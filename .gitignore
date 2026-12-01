@@ -1,0 +1,16 @@
+# Saved sign-in sessions hold cookies. Credentials belong in environment variables, not in a file.
+.auth/
+.env
+.env.*
+
+# Dependencies and caches, restored by the tools
+node_modules/
+__pycache__/
+*.pyc
+
+# Playwright's default output folders
+test-results/
+playwright-report/
+
+# Local settings of a coding agent
+.claude/settings.local.json
